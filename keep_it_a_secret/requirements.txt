@@ -1,0 +1,3 @@
+# keep_it_a_secret — no Python deps needed
+# Requires: jadx (for APK decompilation)
+# Requires: curl (for --check-live with Tor)
